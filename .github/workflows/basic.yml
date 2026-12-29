@@ -1,1 +1,14 @@
+name: Basic CI
 
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  build:
+    runs-on: self-hosted
+
+    steps:
+      name: Check whether it triggers
+      run: echo "Successfully triggered"
+    
